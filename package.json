@@ -1,0 +1,23 @@
+{
+  "name": "rain-please",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A local Knolo pack and audio review tool for short Japanese, Chinese and English Foley labels.",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "check": "node src/check.mjs",
+    "cue": "node src/cue.mjs",
+    "page": "node src/page.mjs",
+    "test": "node --test"
+  },
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/mcp": "0.2.4"
+  }
+}

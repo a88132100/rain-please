@@ -1,0 +1,192 @@
+{
+  "bare": {
+    "label": "雨",
+    "query": "sound 雨",
+    "match": "all",
+    "receiptId": "qr_e3d8af74ce94490298a3eb67",
+    "hits": [
+      {
+        "id": "crow",
+        "objectId": "sha256-0f94c1f58c53e1e145d92e48128a2171e504ca3c962732c559880e49722b9dc4"
+      },
+      {
+        "id": "hearth",
+        "objectId": "sha256-11a9a26da24d07353dbdc5fa119e21f2bb4d4be4964e17468c2536c01206428f"
+      },
+      {
+        "id": "keys",
+        "objectId": "sha256-220d69752f55c493c98dd92db7a71a0b84f62862d685795c777eb025c1550764"
+      },
+      {
+        "id": "gravel",
+        "objectId": "sha256-277aee57262c0ab5390163faf0719b12a3c8f483802b9336427cf2e951f4d7e1"
+      },
+      {
+        "id": "chime",
+        "objectId": "sha256-33ef0a5cce88ce7b71d7383aa445fbe64ebd1f7b51791fe1c987b3164c5e0a22"
+      },
+      {
+        "id": "surf",
+        "objectId": "sha256-4a865bcaf80e2c7119c32addc9e555eab0c740a5c7da6ac987cc64a01ec7a1e8"
+      },
+      {
+        "id": "wind",
+        "objectId": "sha256-504532b827bd54dbd2f14d02c73af2e65d6222dedd50c24ae74caf949444a732"
+      },
+      {
+        "id": "glass",
+        "objectId": "sha256-5cd230bab46a6a47a2adfd4bd4ba43caf5b91a178e410d82f113626bbcbfecc3"
+      }
+    ],
+    "decision": {
+      "status": "unsafe-query"
+    },
+    "terms": [
+      {
+        "text": "sound",
+        "phrase": false
+      }
+    ]
+  },
+  "rain": {
+    "label": "雨",
+    "query": "sound \"雨\"",
+    "match": "all",
+    "receiptId": "qr_8cbad7ddb323469a9725d52e",
+    "hits": [
+      {
+        "id": "rain",
+        "objectId": "sha256-cb7fd7ebc257e54dd860f22460e1e362ba46669e6deee28e6dc369a014f4bc1d"
+      }
+    ],
+    "decision": {
+      "status": "ready",
+      "id": "rain",
+      "objectId": "sha256-cb7fd7ebc257e54dd860f22460e1e362ba46669e6deee28e6dc369a014f4bc1d",
+      "file": "wav/rain.wav",
+      "sha256": "de768b8e70b433eb11bd377474e72ed288d7a8e2de236823b00ba96d566337c4",
+      "edit": "Enter under a cut to an interior. Crossfade the bed rather than butt-looping it."
+    },
+    "terms": [
+      {
+        "text": "sound",
+        "phrase": false
+      },
+      {
+        "text": "雨",
+        "phrase": true
+      }
+    ]
+  },
+  "steps": {
+    "label": "足音",
+    "query": "sound \"足音\"",
+    "match": "all",
+    "receiptId": "qr_cef1c61c477142eba3dd89e1",
+    "hits": [
+      {
+        "id": "gravel",
+        "objectId": "sha256-277aee57262c0ab5390163faf0719b12a3c8f483802b9336427cf2e951f4d7e1"
+      },
+      {
+        "id": "wood",
+        "objectId": "sha256-f9730280dc9fc8010264e39f2093b91c125d2e84737ae1c205d63c801eaf34c9"
+      }
+    ],
+    "decision": {
+      "status": "ambiguous",
+      "choices": [
+        "gravel",
+        "wood"
+      ]
+    },
+    "terms": [
+      {
+        "text": "sound",
+        "phrase": false
+      },
+      {
+        "text": "足音",
+        "phrase": true
+      }
+    ]
+  },
+  "snow": {
+    "label": "雪",
+    "query": "sound \"雪\"",
+    "match": "partial",
+    "receiptId": "qr_986a0402b350457498add68f",
+    "hits": [
+      {
+        "id": "crow",
+        "objectId": "sha256-0f94c1f58c53e1e145d92e48128a2171e504ca3c962732c559880e49722b9dc4"
+      },
+      {
+        "id": "hearth",
+        "objectId": "sha256-11a9a26da24d07353dbdc5fa119e21f2bb4d4be4964e17468c2536c01206428f"
+      },
+      {
+        "id": "keys",
+        "objectId": "sha256-220d69752f55c493c98dd92db7a71a0b84f62862d685795c777eb025c1550764"
+      },
+      {
+        "id": "gravel",
+        "objectId": "sha256-277aee57262c0ab5390163faf0719b12a3c8f483802b9336427cf2e951f4d7e1"
+      },
+      {
+        "id": "chime",
+        "objectId": "sha256-33ef0a5cce88ce7b71d7383aa445fbe64ebd1f7b51791fe1c987b3164c5e0a22"
+      },
+      {
+        "id": "surf",
+        "objectId": "sha256-4a865bcaf80e2c7119c32addc9e555eab0c740a5c7da6ac987cc64a01ec7a1e8"
+      },
+      {
+        "id": "wind",
+        "objectId": "sha256-504532b827bd54dbd2f14d02c73af2e65d6222dedd50c24ae74caf949444a732"
+      },
+      {
+        "id": "glass",
+        "objectId": "sha256-5cd230bab46a6a47a2adfd4bd4ba43caf5b91a178e410d82f113626bbcbfecc3"
+      }
+    ],
+    "decision": {
+      "status": "no-exact-hit"
+    },
+    "terms": [
+      {
+        "text": "sound",
+        "phrase": false
+      },
+      {
+        "text": "雪",
+        "phrase": true
+      }
+    ]
+  },
+  "prose": {
+    "label": "window",
+    "query": "sound \"window\"",
+    "match": "all",
+    "receiptId": "qr_9f5be30614a9437fa1c95018",
+    "hits": [
+      {
+        "id": "rain",
+        "objectId": "sha256-cb7fd7ebc257e54dd860f22460e1e362ba46669e6deee28e6dc369a014f4bc1d"
+      }
+    ],
+    "decision": {
+      "status": "not-a-label"
+    },
+    "terms": [
+      {
+        "text": "sound",
+        "phrase": false
+      },
+      {
+        "text": "window",
+        "phrase": true
+      }
+    ]
+  }
+}

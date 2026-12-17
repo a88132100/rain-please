@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src blob:; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Rain, please. · Foley listening room</title>
+<link rel="icon" href="data:,">
+<style>/*SHEET*/</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="mark"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="currentColor"/><path d="M15 12L10 22M22 10L12 30M28 12L19 30M30 19L25 29" stroke="#f8f6ed" stroke-width="2.4"/></svg><strong>RowReceipt</strong><span class="slash">/</span><span class="micro" data-en="Listening room" data-zh="音效試聽室"></span></div>
+  <div class="tools"><button id="jump" data-en="Receipts" data-zh="查詢憑證"></button><button id="lang">繁中</button></div>
+</div></header>
+<main class="wrap">
+ <section class="intro">
+   <div>
+     <p class="micro key" data-en="01   /   Search by ear" data-zh="01   /   用耳朵驗收搜尋結果"></p>
+     <h1>Rain, <i>please.</i></h1>
+   </div>
+   <p class="story" data-en="The editor asked for 雨 (rain). Both searches reported “all”. Play the first result of each to hear what the quotes changed." data-zh="剪輯師要的是「雨」。兩次搜尋都顯示完全命中。聽聽各自的第一筆，看看一對引號改變了什麼。"></p>
+ </section>
+ <div class="twins">
+   <article id="a" class="side"><div class="art">%%CROW%%<span class="flag">A</span></div><div class="card"></div></article>
+   <article id="b" class="side"><div class="art">%%RAIN%%<span class="flag">B</span></div><div class="card"></div></article>
+ </div>
+ <div class="explain">
+   <div aria-hidden="true" class="quote">“ ”</div>
+   <p data-en="Unquoted terms shorter than three characters drop out. In A, only sound survived. In B, quoting 雨 kept the character in the query." data-zh="少於三個字元的詞若未加引號，就會被略過。A 只留下 sound，B 用引號保留了「雨」。"></p>
+   <button class="link" id="compare" data-en="See the two plans ↘" data-zh="比較查詢紀錄 ↘"></button>
+ </div>
+ <section id="library">
+   <div class="sectionTitle">
+    <div><p class="micro key" data-en="02   /   Clip library" data-zh="02   /   音效庫"></p>
+      <h2 data-en="Thirteen small sounds" data-zh="十三段短音效"></h2>
+      <p class="sub" data-en="Original synthesis · 48 kHz mono WAV · Apache-2.0" data-zh="原創合成音效 · 48 kHz 單聲道 WAV · Apache-2.0"></p>
+    </div>
+    <div class="finder">
+      <label for="search" class="micro" data-en="Filter by label" data-zh="依標籤篩選"></label>
+      <div><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg><input id="search" type="search" placeholder="雨   /   足音   /   glass" maxlength="64" autocomplete="off"><span id="count"></span></div>
+    </div>
+   </div>
+   <div id="sheet"></div>
+ </section>
+ <section id="proof">
+    <div class="sectionTitle"><div><p class="micro key" data-en="03   /   Reproducibility" data-zh="03   /   重現測試"></p>
+    <h2 data-en="Read the receipts" data-zh="查看憑證"></h2></div>
+    <button class="outline" id="check" data-en="Check local files" data-zh="核對內嵌檔案"></button></div>
+    <p class="sub" id="checkStatus" role="status"></p>
+    <div class="audit" id="audit"></div>
+    <div class="pin" id="pin"></div>
+    <p class="sub" data-en="These are captured runs from a local Knolo MCP server. This page checks file hashes. Use the CLI to replay each receipt. A valid receipt cannot tell you what the editor meant or how a clip sounds." data-zh="本頁重播已記錄的 Knolo MCP 查詢，並能比對檔案雜湊值。重新驗證查詢需要命令列工具。憑證能確認紀錄完整，音效是否符合剪輯意圖仍要試聽。"></p>
+ </section>
+ <div class="sr" role="status" id="status"></div>
+</main>
+<footer><div class="wrap"><span>RowReceipt &nbsp; / &nbsp; Rain, please. &nbsp; v1.0</span>
+<a href="https://github.com/a88132100/rain-please" target="_blank" rel="noreferrer" data-en="Source &amp; replay guide ↗" data-zh="原始碼與驗證步驟 ↗"></a></div></footer>
+<noscript>This offline listener requires JavaScript.</noscript>
+<script id="records" type="application/json">%%DATA%%</script>
+<script>/*APP*/</script></body></html>

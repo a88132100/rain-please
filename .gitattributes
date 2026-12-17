@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.wav binary
+*.v5 binary
+*.png binary
+*.receipt.json -text
+*.html linguist-generated=true
+proof/*.json linguist-generated=true

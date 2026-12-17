@@ -1,0 +1,8 @@
+node_modules/
+*.log
+.DS_Store
+trial.mjs
+probe.mjs
+coverage/
+scratch/
+.env*
